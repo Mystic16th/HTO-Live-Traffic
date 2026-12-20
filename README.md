@@ -1,63 +1,37 @@
 # HTO Live Traffic
 
 **The Greek sky comes alive in Falcon BMS.**
+A live-traffic Tactical Engagement for the HTO theater v1.0.5, Falcon BMS 4.38. Created by Mystic_J.
 
-HTO Live Traffic builds a live-traffic Tactical Engagement (`Base_Default.tac`) for the **HTO theater v1.0.4** in **Falcon BMS 4.38**. From 07:00Z and around the clock, the skies and seas of Greece fill with traffic, just like the real thing. You then build your own flights on top of it in TE.
-
-Created by **Mystic_J** · 393 Squadron, 16th Ark Angels
-
-## Download
-
-Get the latest version from the **[Releases](../../releases/latest)** page:
-
-- `HTO_Live_Traffic_v<version>.exe`: the program
-- `HTO_Live_Traffic_Overview.pdf`: a short guide (optional)
-
-There is no installer. Download the .exe, put it in any folder and run it.
-
-> Windows SmartScreen may warn you because the program is not signed. Click **More info → Run anyway**.
+From 07:00Z and around the clock, the skies and seas of Greece fill with traffic, just like the real thing.
 
 ## What you get
 
-**Up to 358 flights a day**
-- Airline A320s to and from Athens, Thessaloniki, Rhodes, Heraklion, Chania, Santorini and more, with extra island flights in summer.
-- Hellenic Air Force fighters (F-16, Mirage 2000-5, Rafale, F-4) in pairs and four-ships, with real loadouts and squadron skins.
-- C-27J and C-130 transports, helicopters, T-6 trainers and P-3 maritime patrols.
-- Real-world callsigns for every airline and squadron.
-
-**165 to 180 ships every day**
-- Ferries on their real timetables (Piraeus – Heraklion, Chania, the Cyclades, Rhodes, the Ionian).
-- Cargo ships and tankers on the real shipping lanes, based on **EMSA** traffic density data (via the EU's EMODnet).
-- Ships at anchor outside Piraeus, Elefsina, Agioi Theodoroi and Thessaloniki, placed from real **MarineTraffic** AIS pictures.
-
-**A different sky and sea every day**
-- A new schedule every day. Everyone who runs it on the same day gets the same traffic, which suits multiplayer.
-- Seasons: summer island flights, extra summer ferries, and cruise ships from April to October.
-- Weekdays and weekends: the Air Force flies less on Saturday and Sunday, just like the real one.
-- Greek summer and winter time are handled automatically.
+- **Up to 410 flights a day** (316 in winter):
+  - Domestic and international A320s (callsigns Aegean, Elvis and Angel), based on real traffic data.
+  - Hellenic Air Force F-16s, Mirage 2000-5s, Rafales and F-4s with their training loadouts.
+  - C-27J and C-130 transports, helicopters, T-6s and P-3Cs.
+- **170 to 195 ships a day:** ferries on their real timetables, cargo ships and tankers on the real shipping lanes, anchorages, cruise ships in summer, navy and coast guard patrols. Every ship sails at its own real speed.
+- **A different sky and sea every day.** Seasons, weekends and Greek summer/winter time follow the real date. The day changes at 00:00Z, at the same moment for everyone.
 
 ## How to use it
 
-1. Run `HTO_Live_Traffic_v<version>.exe`. A map of the HTO opens in your web browser. Leave the black window open while you use the map.
-2. **Sterile areas (optional):** draw polygons or circles on the map. No traffic will fly through them. Use them for ROZ, MOA, exercises or training ranges.
-3. **Take-off time:** type the time you want to take off, in Zulu (for example `15:00`). The TE clock starts 2 hours earlier, so the traffic is already flying when you take off.
-4. Click **Create the mission file**. The program writes `Base_Default.tac` and `Base_Default.l16.txtpb` next to itself.
-5. Open `Base_Default.tac` in TE and build your own flights on top of the live traffic.
+1. Download `HTO_Live_Traffic_v1.9.0.exe` from the latest release and put it anywhere.
+2. Run it. A map of the HTO opens in your web browser. Leave the black window open while you use the map.
+3. **Sterile areas (optional):** draw the areas you want kept clear (polygon or circle), each with a lower and upper limit. Traffic is steered around them, or over or under them. Press **LINE** next to an area to draw it as a LINE on the HSD.
+4. **Take-off time:** type the time you want to take off in Zulu, e.g. `15:00` (07:01Z or later). The TE clock starts 2 hours earlier, so the sky is already full when you take off.
+5. **Real-world NOTAMs (optional):** tick it to load today's area NOTAMs of the Athinai FIR (source: HCAA Aero webGIS). Traffic is steered around the active ones. Click a NOTAM on the map to draw it as a LINE.
+6. **Create the mission file.** The program writes `Live_Traffic.tac`, `Live_Traffic.l16.txtpb` and `Live_Traffic.ini` (the LINES) next to itself. Keep them together and copy them to your campaign folder.
+7. Open `Live_Traffic.tac` in TE and add your own flights, with the take-off time you gave on the map.
 
-> **Important:** do not change the start time inside TE. BMS does not fly the hours you skip, so flights are left stuck in place. Set the time **only** in HTO Live Traffic.
+**Do not change the start time inside TE.** BMS does not fly the hours you skip, and the game can crash. Set the time only in HTO Live Traffic.
 
-## Requirements
+In multiplayer only the host's file counts, so the host sets the areas and the take-off time.
 
-- Windows 10 or 11 (64-bit)
-- Falcon BMS 4.38 with the HTO theater v1.0.4
-- A web browser for the map. No Internet connection is needed.
+## Good to know
 
-## Data sources
+- Runs locally, with nothing to install. Nothing about you is sent anywhere. The program only goes online to check for a new version and, if you tick them, to get the NOTAMs.
+- Your areas are kept in `Live_Traffic_areas.json` next to the program. Send it to your wingmen to share the same areas.
+- All traffic flies under the US flag, so it stays out of the Greek flight lists.
 
-- **EMSA, via EMODnet:** long-term ship route density, used to draw the cargo and tanker lanes.
-- **MarineTraffic:** a single AIS snapshot (22 November 2026) for the anchorages, so the daily numbers are approximate.
-
-## Part of the HTO ecosystem
-
-- **HTO Live Traffic:** live air and sea traffic
-- **[HTO Live Weather](https://github.com/Mystic16th/HTO-Live-Weather):** real weather and .fmap files for the HTO
+The full guide and the changelog are in `HTO_Live_Traffic_Overview.pdf`.
