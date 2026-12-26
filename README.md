@@ -1,7 +1,7 @@
 # HTO Live Traffic
 
 **The Greek sky comes alive in Falcon BMS.**
-A live-traffic Tactical Engagement for the HTO theater v1.0.5, Falcon BMS 4.38. Created by Mystic_J.
+A live-traffic Tactical Engagement for the HTO theater, Falcon BMS. Created by Mystic_J.
 
 From 07:00Z and around the clock, the skies and seas of Greece fill with traffic, just like the real thing.
 
