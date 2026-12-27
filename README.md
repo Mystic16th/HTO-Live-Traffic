@@ -16,12 +16,12 @@ From 07:00Z and around the clock, the skies and seas of Greece fill with traffic
 
 ## How to use it
 
-1. Download `HTO_Live_Traffic_v1.9.1.exe` from the latest release and put it anywhere.
-2. Run it. A map of the HTO opens in your web browser. Leave the black window open while you use the map. If more than one BMS is installed on your PC, choose the one you fly.
+1. Download `HTO_Live_Traffic_v1.9.3.exe` from the latest release and put it anywhere.
+2. Run it. A map of the HTO opens in your web browser. Leave the black window open while you use the map. If more than one BMS is installed on your PC, choose the one you fly. The program remembers it; **Change BMS** at the top left lets you pick another one.
 3. **Sterile areas (optional):** draw the areas you want kept clear (polygon or circle), each with a lower and upper limit. Traffic is steered around them, or over or under them. Press **LINE** next to an area to draw it as a LINE on the HSD.
 4. **Take-off time:** type the time you want to take off in Zulu, e.g. `15:00` (07:01Z or later). The TE clock starts 2 hours earlier, so the sky is already full when you take off.
 5. **Real-world NOTAMs (optional):** tick it to load today's area NOTAMs of the Athinai FIR (source: HCAA Aero webGIS). Traffic is steered around the active ones. Click a NOTAM on the map to draw it as a LINE.
-6. **Create the mission file.** The program writes `Live_Traffic.tac`, `Live_Traffic.l16.txtpb` and `Live_Traffic.ini` (the LINES) next to itself. Keep them together and copy them to the campaign folder of the BMS you chose.
+6. **Create the mission file.** Choose the folder for the files, normally the campaign folder of your BMS. The program writes `Live_Traffic.tac`, `Live_Traffic.l16.txtpb` and `Live_Traffic.ini` (the LINES) there. Next time the window opens at the same folder. It asks before it replaces old files.
 7. Open `Live_Traffic.tac` in TE and add your own flights, with the take-off time you gave on the map.
 
 **Do not change the start time inside TE.** BMS does not fly the hours you skip, and the game can crash. Set the time only in HTO Live Traffic.
